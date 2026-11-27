@@ -354,8 +354,8 @@ def draw_page():
     y3, h3 = 500, 168
     story(cv, M, y3, 310, h3, RED, "KYIV",
           "MISSILES HIT KYIV",
-          "113 drones fired overnight; 87 downed, Ukraine says. "
-          "Missiles hit a shopping centre; 7 wounded.")
+          "113 drones fired at Ukraine overnight; 87 downed or "
+          "neutralised, Ukraine says. Missiles hit a mall; 7 wounded.")
     story(cv, M + 330, y3, 310, h3, TEAL, "CONGO",
           "EBOLA TOLL RISING",
           "Cases reach 12,021, with 5,904 deaths, across 8 "
@@ -386,10 +386,10 @@ def draw_page():
     cv.text(M + 14, y5 + 12, "ALSO ON THIS DAY", 2, NAVY)
     bw = (W - 2 * M - 28) // 3
     items = [
-        ("LONDON -- ", "UK net migration falls to 77,000, the lowest "
-         "since 1997, official figures show."),
-        ("BISSAU -- ", "Junta delays the vote to November 2028, two "
-         "years on from the coup."),
+        ("LONDON -- ", "UK net migration 77,000, the lowest since "
+         "1997 outside the pandemic, official figures show."),
+        ("BISSAU -- ", "Junta delays the vote to November 2028, "
+         "extending its rule by two years."),
         ("KATHMANDU -- ", "Nepal begins the process to declare 3,915 "
          "missing dead: 3,292 Nepali, 623 foreign."),
     ]

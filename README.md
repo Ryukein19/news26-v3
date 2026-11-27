@@ -35,13 +35,14 @@ A bright one-page newspaper front page, one composition:
 ## Verification (all re-checked 2+ ways, 2026-11-28)
 
 - Macy's: parade moved to Sat 28 Nov, first postponement in
-  100 years; gusts forecast 60-65 mph (WSJ, CNN, NorthJersey).
+  100 years; gusts forecast 60-65 mph (WSJ, quoting Mayor Mamdani;
+  CNN and NorthJersey put the NYC ceiling lower, ~50 mph).
 - Kuwait: 2 Italian technicians killed; Italy says Iranian-made
   drones; Iran denies (Reuters, CNN, WSJ).
 - EU: no deal on the nearly 1.6tn euros budget or the 45bn euros
   Ukraine loan (Reuters, Euronews).
-- Kyiv: 113 drones, 87 downed, 7 wounded, shopping centre hit
-  (Reuters, NY Post).
+- Kyiv: 113 drones fired at Ukraine, 87 downed or neutralised,
+  7 wounded, shopping centre hit (Reuters, NY Post).
 - Congo Ebola: 12,021 cases, 5,904 deaths, 8 provinces,
   Bundibugyo strain (Reuters, 26 Nov data release).
 - Gaza: Israel kills Khaled Abu Nada in Deir al-Balah; Hamas
@@ -51,9 +52,10 @@ A bright one-page newspaper front page, one composition:
 - Hong Kong: 168 killed at Tai Po, first anniversary (AP, AFP).
   The 168 is the death toll of the 26 Nov 2025 fire; the 26 Nov
   2026 event is the anniversary itself.
-- London: UK net migration 77,000, lowest since 1997 (ONS via
-  Reuters/BBC).
-- Bissau: junta delays vote to November 2028 (Reuters, AP).
+- London: UK net migration 77,000, lowest since 1997 outside the
+  pandemic (ONS via Reuters/BBC).
+- Bissau: junta delays vote to November 2028, extending its rule
+  by two years (Reuters, AP).
 - Kathmandu: process starts to declare 3,915 missing dead
   (3,292 Nepali + 623 foreign) — a process, not a declaration
   (AFP, PTI).
