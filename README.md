@@ -38,8 +38,8 @@ A bright one-page newspaper front page, one composition:
 
 ## Verification (all re-checked 2+ ways, 2026-11-28)
 
-- Macy's: parade moved to Sat 28 Nov, first postponement in
-  100 years; gusts forecast 60-65 mph (WSJ, quoting Mayor Mamdani;
+- Macy's: the 100th parade moves to Saturday 28 Nov; gusts
+  forecast 60-65 mph (WSJ, quoting Mayor Mamdani;
   CNN and NorthJersey put the NYC ceiling lower, ~50 mph).
 - Kuwait: 2 Italian technicians killed; Italy says Iranian-made
   drones; Iran denies (Reuters, CNN, WSJ).
@@ -80,7 +80,7 @@ Every numeral appears once, with one value, except the date itself
 (26 November 2026, masthead and footer, identical) and "25 Nov"
 (footer, once, for both excluded items):
 
-100 years; 60-65 mph; Sat 28 Nov; 2 killed; 1.6tn; 45bn; 113;
+100th parade; 60-65 mph; Saturday 28 Nov; 2 killed; 1.6tn; 45bn; 113;
 87; 7; 12,021; 5,904; 8 provinces; 3.25%; 9 injured; 168;
 77,000; 1997; 2028; 3,915 = 3,292 + 623. No number is repeated
 with a different value anywhere on the page.

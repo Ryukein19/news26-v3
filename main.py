@@ -333,8 +333,7 @@ def draw_page():
     cv.text(lx + 16, ly + 84, "THE PARADE", 5, NAVY)
     cv.para(lx + 16, ly + 132,
             "A Thanksgiving Day storm brings gusts forecast at 60-65 mph. "
-            "The Macy's parade moves to Sat 28 Nov, the first "
-            "postponement in 100 years.",
+            "It forces the 100th Macy's parade to Saturday 28 Nov.",
             560, 2, (38, 46, 62), leading=17)
     storm_scene(cv, lx + 600, ly + 14, lw - 616, lh - 28)
 
