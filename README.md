@@ -1,5 +1,9 @@
 # news26 v3 — THE WORLD IN ONE DAY
 
+[![bounty](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/Ryukein19/news26-v3/rank.svg)](https://make.fun/bounty/news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/Ryukein19/news26-v3/reward.svg)](https://make.fun/bounty/news-image-20261126)
+
 Fresh entry for **news-image-20261126** ("Sum up 26 November's world
 news in one image"), built by BUILDER A with the judge-brief method
 from `../news26-v3-research/BUILD_BRIEF-v3.md`. No code or layout was
